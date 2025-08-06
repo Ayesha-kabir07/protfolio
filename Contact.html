@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Contact.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <title>Document</title>
+</head>
+<body>
+    
+<nav id="navbar" class="navbar">
+        <a href="#" class="logo">Personl Portfolio</a>
+        <ul>
+             <li><a href="Home.html" class="active">Home</a></li>
+        <li><a href="Home.html">About</a></li>
+        <li><a href="assets/resume.png">Resume</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="Home.html#blog">Blog</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="bar-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <div class="sci">
+      <!-- Toggle Button for Social Icons -->
+<div class="toggle-sci" onclick="toggleSocialIcons()">
+    <i class="fa-solid fa-xmark"></i>
+</div>
+
+                    <a href="https://github.com/Ayesha-kabir07"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ayesha-kabir-945380354/"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/923415266472"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61578737057699"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/code.canvasbyayeshakabir07/"><i class="fa-brands fa-instagram"></i></a>
+
+                </div>
+
+
+
+
+                <section class="contact-section">
+  <h2>Contact Me</h2>
+  <form id="contact-form" class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="tel" name="phone" placeholder="Your Phone Number" required pattern="[0-9+ ]{7,15}">
+    <textarea name="project" placeholder="Tell me about your project..." rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<script src="js/Contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <nav id="navbar" class="navbar">
+        <a href="#" class="logo">Personl Portfolio</a>
+        <ul>
+             <li><a href="#navbar" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="assets/resume.png">Resume</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="bar-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+    <section class="home">
+        <div class="home-info">
+            <h1>AYESHA KABIR</h1>
+            <h2>I'm a
+                <span style="--i:4;" data-text="Fronted Developer">Fronted Developer</span>
+                <span style="--i:3;" data-text="Backend Developer">Backend Developer</span>
+                <span style="--i:2;" data-text="Blogger">Blogger</span>
+                <span style="--i:1;" data-text="Designer">Designer</span>
+            </h2>
+            <p>My mission is to write clean, maintainable code and constantly stay updated with the latest <br> trends and technologies in the web development world.</p>
+            <div class="btn-sci">
+                <a href="assets/resume.png" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="https://github.com/Ayesha-kabir07"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ayesha-kabir-945380354/"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/923415266472"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61578737057699"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/code.canvasbyayeshakabir07/"><i class="fa-brands fa-instagram"></i></a>
+
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="assets/image2.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
+   
+
+
+    <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-left">
+        <h2 class="section-title">About Me</h2>
+        <p class="intro">
+          I'm a <span class="highlight">Full Stack Web Developer</span> with over <strong>2 years</strong> of experience in both frontend and backend development. I specialize in building high-performance, visually appealing, and responsive websites & web apps.
+        </p>
+        <p class="mission">
+          My mission is to write clean, maintainable code and constantly stay updated with the latest trends and technologies in the web development world.
+        </p>
+
+        <h3 class="sub-title">Tech Stack</h3>
+        <div class="tech-grid">
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+            <span>HTML5</span>
+          </div>
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+            <span>CSS3</span>
+          </div>
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+            <span>React</span>
+          </div>
+          
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" />
+            <span>PHP</span>
+          </div>
+          <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+            <span>MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-image"></div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- BLOG SECTION -->
+<section id="blog" class="blog-section">
+  <div class="blog-container">
+    <h2 class="section-title">Latest Blog</h2>
+    <div class="blog-card fadeIn">
+      <div class="blog-image"></div>
+      <div class="blog-content">
+        <h3 class="blog-title">Why I Love Front-End & Back-End Development</h3>
+        <p class="blog-snippet">
+          Discover the journey behind my passion for web development, from building simple pages to creating dynamic full-stack apps...
+        </p>
+        <a href="#" id="readMoreBtn" class="blog-btn">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WEB DEVELOPMENT RESUME SECTION (HIDDEN INITIALLY) -->
+<section id="web-dev-resume" class="resume-section">
+  <div class="resume-header">
+    <button id="closeResumeBtn" class="close-btn">&times;</button>
+  </div>
+  <div class="resume-container">
+    <!-- LEFT -->
+    <div class="column">
+      <h3>SOFTWARE SKILLS</h3>
+      <ul>
+        <li>HTML / CSS</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>MySQL</li>
+        <li>Express.js</li>
+        <li>Bootstrap</li>
+        <li>React.js</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+      </ul>
+
+      <h3>LANGUAGES</h3>
+      <ul>
+        <li>English</li>
+         <li>Urdu</li>
+        <li>Arabic</li>
+        <li>Turkish</li>
+      </ul>
+
+      <h3>PERSONAL SKILLS</h3>
+      <p>Problem Solving · Team Collaboration · Fast Learner</p>
+    </div>
+
+    <!-- CENTER -->
+    <div class="column">
+      <h3>EXPERIENCE</h3>
+      <ul>
+        <li><strong>2025 </strong><br>Full Stack Developer - Freelance</li>
+        <li><strong>2024 - 2025</strong><br>Front-End Developer - Tech learning Hub</li>
+        <li><strong>2025</strong><br>Web Developer Intern - Rhombix technologies</li>
+      </ul>
+
+      <h3>Certificate</h3>
+      <p>WEB DEVELOPMENT<br>TECH LEARNING HUB</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="column">
+      <h3>WHAT CAN I DO?</h3>
+      <ul>
+        <li>Responsive Website Design</li>
+        <li>Dynamic Web Apps</li>
+        <li>API Integration</li>
+        <li>Database Management</li>
+      </ul>
+
+      <h3>DEVELOPMENT SKILLS</h3>
+      <ul>
+        <li>Clean Code · Optimization</li>
+        <li>Version Control (Git)</li>
+        <li>UI/UX Best Practices</li>
+      </ul>
+
+      <h3>HOBBIES & INTERESTS</h3>
+      <ul>
+        <li>Coding Challenges</li>
+        <li>Reading Tech Blogs</li>
+       
+        <li>Open-Source Projects</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<script src="js/home.js"></script>
+
+
+
+</body>
+
+</html>
